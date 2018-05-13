@@ -10,7 +10,7 @@ In order to launch the app on a local (development) machine, you will need the f
 
 ```bash
 $ git clone https://github.com/kriasoft/react-firebase-starter.git MyApp
-$ cd MyApp
+$ code ./MyApp            # Open ./MyApp folder in VS Code editor
 ```
 
 #### Step 2. Update database connection settings in the `.env` file
