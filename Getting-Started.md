@@ -1,1 +1,1 @@
-**React Starter Kit** _Serverless Edition_ is a production ready template for bootstraping dashboard-like web applications.
+**React Starter Kit** _Serverless Edition_ is a production ready template for bootstraping dashboard-like web applications using a set of mainstream tools and libraries - Create React App, React.js, Material UI, GraphQL.js, Passport.js and Postgres.
