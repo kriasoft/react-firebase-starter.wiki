@@ -27,7 +27,7 @@ PGPORT=5432
 
 #### Step 3. Configure the database and launch the app
 
-Running `yarn setup` will create a new database if it doesn't exist and migrate it to the latest version using migration file(s) from the `migrations/` folder.
+Running `yarn setup` will create a new database if it doesn't exist and migrate it to the latest version using migration file(s) from the `migrations/` folder. See `scripts/setup.js` to get an idea what this script does.
 
 ```bash
 $ yarn setup
