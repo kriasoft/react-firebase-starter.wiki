@@ -1,1 +1,1 @@
-**React Starter Kit** _for Firebase_ is a production ready templates for bootstraping dashboard-like web applications.
+**React Starter Kit** _Serverless Edition_ is a production ready templates for bootstraping dashboard-like web applications.
