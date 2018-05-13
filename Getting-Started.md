@@ -5,7 +5,7 @@ In order to launch the app on a local (development) machine, you will need the f
 * [Node.js](https://nodejs.org/) v9 or newer + [Yarn](https://yarnpkg.com/) package manager + [Watchman](https://facebook.github.io/watchman/)
 * Ether local or remote instance of PostgreSQL database
 
-#### Step 1. Clone and launch the app
+#### Step 1. Clone React Starter Kit repository to a new folder
 
 ```bash
 $ git clone https://github.com/kriasoft/react-firebase-starter.git MyApp
