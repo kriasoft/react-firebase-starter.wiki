@@ -13,9 +13,17 @@ $ git clone https://github.com/kriasoft/react-firebase-starter.git MyApp
 $ cd MyApp
 ```
 
-#### Step 2. Update database connection settings in `.env`
+#### Step 2. Update database connection settings in the `.env` file
 
 NOTE: Default settings should work fine if you have a local instance of PostgreSQL installed
+
+```env
+PGHOST=localhost
+PGUSER=postgres
+PGDATABASE=app
+PGPASSWORD=
+PGPORT=5432
+```
 
 #### Step 3. Configure the database and launch the app
 
