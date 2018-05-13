@@ -1,2 +1,2 @@
-#### [Getting Started](./getting-started)
-#### [How to Contribute](./contributing)
+##### [Getting Started](./getting-started)
+##### [How to Contribute](./contributing)
