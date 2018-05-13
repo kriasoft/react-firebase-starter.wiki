@@ -15,7 +15,7 @@ $ cd MyApp
 
 #### Step 2. Update database connection settings in the `.env` file
 
-NOTE: Default settings should work fine if you have a local instance of PostgreSQL installed
+NOTE: Default settings should work fine if you have a local instance of PostgreSQL installed.
 
 ```env
 PGHOST=localhost
