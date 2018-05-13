@@ -13,6 +13,8 @@ $ git clone https://github.com/kriasoft/react-firebase-starter.git MyApp
 $ code ./MyApp            # Open ./MyApp folder in VS Code editor
 ```
 
+..where _MyApp_ is the name of your project.
+
 #### Step 2. Update database connection settings in the `.env` file
 
 NOTE: Default settings should work fine if you have a local instance of PostgreSQL installed.
