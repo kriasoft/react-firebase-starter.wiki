@@ -1,1 +1,1 @@
-Welcome to the react-firebase-starter wiki!
+*React Starter Kit* _for Firebase_ is a production ready templates for bootstraping dashboard-like web applications.
