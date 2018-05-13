@@ -1,2 +1,3 @@
 1. **[Getting Started](./getting-started)**
-2. **[Contributing](./contributing)**
+2. **[FAQ](./faq)
+3. **[Contributing](./contributing)**
