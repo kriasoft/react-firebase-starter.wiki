@@ -1,1 +1,2 @@
-Welcome to the react-firebase-starter wiki!
+1. [Getting Started](./getting-started)
+2. [Contributing](./contributing)
