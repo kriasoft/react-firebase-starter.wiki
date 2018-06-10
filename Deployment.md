@@ -11,3 +11,10 @@ $ firebase functions:config:set google.client_secret="..."
 $ firebase functions:config:set facebook.app_id="..."
 $ firebase functions:config:set facebook.app_secret="..."
 ```
+
+Afterward, deploy the app as described in README:
+
+```bash
+$ yarn deploy         # Deploys to stating/test environment
+$ yarn deploy-prod    # Deploys to production environment
+```
