@@ -6,7 +6,7 @@
 
 #### 3. Tweak environment variables in `.env.production` file
 
-#### 4. Set API keys, secrets, database passwords via [Firebase Config API](https://firebase.google.com/docs/functions/config-env) for each of your GCP projects
+#### 4. Set API keys and secrets via [Firebase Config API](https://firebase.google.com/docs/functions/config-env) for each of your GCP projects
 
 ```bash
 $ firebase --project=example-prod functions:config:set \
@@ -22,7 +22,7 @@ $ firebase --project=example-prod functions:config:set \
     app.password="xxxxx"
 ```
 
-#### 5. Deploy the app by running
+#### 5. Finally, deploy the app by running
 
 ```bash
 $ yarn deploy-test    # Deploys to test/staging environment
