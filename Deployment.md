@@ -22,6 +22,8 @@ $ firebase --project=example-prod functions:config:set \
     app.password="xxxxx"
 ```
 
+These configuration settings will override the default ones provided in `.env/.env.production` files.
+
 #### 5. Finally, deploy the app by running
 
 ```bash
