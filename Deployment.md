@@ -27,13 +27,13 @@ These configuration settings will override and extend the default ones provided 
 #### 5. Finally, deploy the app by running
 
 ```bash
-$ yarn deploy-test            # Deploys to test/staging environment
-$ yarn deploy-prod            # Deploys to production environment
+$ yarn deploy-test            # Deploys to the test/staging environment
+$ yarn deploy-prod            # Deploys to the production environment
 ```
 
 ## Migrating database schema
 
 ```bash
-$ yarn db-migrate --env=test  # Migrate TEST database to the latest version
-$ yarn db-migrate --env=prod  # Migreate PROD database to the latest version
+$ yarn db-migrate --env=test  # Migrates TEST database to the latest version
+$ yarn db-migrate --env=prod  # Migrates PROD database to the latest version
 ```
