@@ -4,7 +4,7 @@
 
 #### 2. Instal [Firebase CLI](https://firebase.google.com/docs/cli/) and authenticate (`firebase login`)
 
-#### 3. Tweak environment variables in `.env.production` file
+#### 3. Tweak environment variables in `.env` and/or `.env.production` files
 
 #### 4. Set API keys and secrets via [Firebase Config API](https://firebase.google.com/docs/functions/config-env) for each of your GCP projects
 
