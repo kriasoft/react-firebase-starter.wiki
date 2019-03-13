@@ -30,3 +30,10 @@ These configuration settings will override and extend the default ones provided 
 $ yarn deploy-test    # Deploys to test/staging environment
 $ yarn deploy-prod    # Deploys to production environment
 ```
+
+## Migrating database schema
+
+```
+$ yarn db-migrate --env=test
+$ yarn db-migrate --env=prod
+```
