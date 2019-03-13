@@ -1,4 +1,4 @@
-## Deploying the app to [Google Cloud](https://cloud.google.com/) and/or Firebase
+## Deploying the app to [Google Cloud](https://cloud.google.com/) and/or [Firebase](https://firebase.google.com/)
 
 #### 1. Create a new [GCP project](https://cloud.google.com/resource-manager/docs/creating-managing-projects) and [Cloud SQL](https://cloud.google.com/sql/docs/postgres/quickstart) database instance
 
