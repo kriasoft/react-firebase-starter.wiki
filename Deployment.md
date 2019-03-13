@@ -1,20 +1,30 @@
-Before deploying the app for the first time, ensure that all the required configuration variables (such as database connection settings) will be available at run-time. This way the exact same code can be deployed to production and staging/test environments.
+## Deploying the app to Google Cloud / Firebase
+
+#### 1. Create a new [GCP project](https://cloud.google.com/resource-manager/docs/creating-managing-projects) and [Cloud SQL](https://cloud.google.com/sql/docs/postgres/quickstart) database instance
+
+#### 2. Instal [Firebase CLI](https://firebase.google.com/docs/cli/) and authenticate (`firebase login`)
+
+#### 3. Tweak environment variables in `.env.production` file
+
+#### 4. Set API keys, secrets, database passwords via [Firebase Config API](https://firebase.google.com/docs/functions/config-env) for each of your GCP projects
 
 ```bash
-$ firebase use dev
-$ firebase functions:config:set app.origin="https://example.com"
-$ firebase functions:config:set db.database="..."
-$ firebase functions:config:set db.user="..."
-$ firebase functions:config:set db.password="..."
-$ firebase functions:config:set google.client_id="..."
-$ firebase functions:config:set google.client_secret="..."
-$ firebase functions:config:set facebook.app_id="..."
-$ firebase functions:config:set facebook.app_secret="..."
+$ firebase --project=example-prod functions:config:set \
+    app.app_origin="https://example.com" \
+    app.gcp_service_key="xxxxx" \
+    app.gcp_server_key="xxxxx" \
+    app.jwt_secret="xxxxx" \
+    app.google_client_id="xxxxx" \
+    app.google_client_secret="xxxxx" \
+    app.facebook_app_id="xxxxx" \
+    app.facebook_app_secret="xxxxx" \
+    app.pgdatabase="xxxxx" \
+    app.password="xxxxx"
 ```
 
-Afterward, deploy the app as described in README:
+#### 5. Deploy the app by running
 
 ```bash
-$ yarn deploy         # Deploys to stating/test environment
+$ yarn deploy-test    # Deploys to test/staging environment
 $ yarn deploy-prod    # Deploys to production environment
 ```
