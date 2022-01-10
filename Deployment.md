@@ -2,7 +2,7 @@
 
 #### 1. Create a new [GCP project](https://cloud.google.com/resource-manager/docs/creating-managing-projects) and [Cloud SQL](https://cloud.google.com/sql/docs/postgres/quickstart) database instance
 
-#### 2. Instal [Firebase CLI](https://firebase.google.com/docs/cli/) and authenticate (`firebase login`)
+#### 2. Install [Firebase CLI](https://firebase.google.com/docs/cli/) and authenticate (`firebase login`)
 
 #### 3. Tweak environment variables in `.env` and/or `.env.production` files
 
