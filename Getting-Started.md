@@ -3,7 +3,7 @@
 In order to launch the app on a local (development) machine, you will need the following tools installed:
 
 * [Node.js](https://nodejs.org/) v9 or newer + [Yarn](https://yarnpkg.com/) package manager + [Watchman](https://facebook.github.io/watchman/)
-* Ether local or remote instance of PostgreSQL database
+* Either local or remote instance of PostgreSQL database
 * And, optionally, [VS Code](https://code.visualstudio.com/) code editor with the following plug-ins: Project Snippets, EditorConfig, ESLint, Flow, Prettier, and Babel JavaScript.
 
 #### Step 1. Clone React Starter Kit repository to a new folder
